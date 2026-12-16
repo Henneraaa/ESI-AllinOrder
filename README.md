@@ -47,6 +47,7 @@ Abre o endereço apresentado pelo Vite, normalmente `http://localhost:5173/`.
 - `src/layouts`: estrutura comum da aplicação.
 - `src/data`: dados temporários de demonstração.
 - `src/styles`: estilos globais.
+
 O ALL IN ORDER é um sistema de gestão financeira e acompanhamento de
 obras, destinado a apoiar empresas e profissionais do setor da
 construção civil na organização dos seus projetos.
